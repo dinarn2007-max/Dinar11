@@ -1,0 +1,1023 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AKB-Help — Аккумуляторы в Алматы. Доставка 30 минут, круглосуточно</title>
+  <meta name="description" content="Купить автомобильный аккумулятор в Алматы с доставкой за 30 минут. VARTA, BOSCH, GIGAWATT. Гарантия 2 года. Работаем 24/7.">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --blue-dark: #0b2472;
+      --blue: #1565c0;
+      --blue-light: #1e88e5;
+      --yellow: #ffd600;
+      --yellow-dark: #f9a800;
+      --white: #ffffff;
+      --gray: #f5f7fa;
+      --gray-mid: #e0e6f0;
+      --text: #1a1a2e;
+      --text-mid: #4a5568;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.6;
+    }
+
+    /* ── HEADER ── */
+    .header {
+      background: var(--blue-dark);
+      padding: 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 12px rgba(0,0,0,.4);
+    }
+    .header-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 24px;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+    }
+    .logo-icon {
+      background: var(--yellow);
+      color: var(--blue-dark);
+      font-size: 22px;
+      font-weight: 900;
+      padding: 4px 10px;
+      border-radius: 6px;
+      letter-spacing: -1px;
+    }
+    .logo-text { color: var(--white); font-size: 22px; font-weight: 700; }
+    .logo-text span { color: var(--yellow); }
+
+    .header-contacts {
+      display: flex;
+      gap: 24px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .contact-item { display: flex; flex-direction: column; }
+    .contact-item a {
+      color: var(--white);
+      text-decoration: none;
+      font-size: 17px;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+    .contact-item a:hover { color: var(--yellow); }
+    .contact-item small { color: #90a8d0; font-size: 12px; }
+
+    .header-info {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .header-info span { color: #90a8d0; font-size: 13px; }
+    .header-info strong { color: var(--white); font-size: 13px; }
+
+    .btn-callback {
+      background: var(--yellow);
+      color: var(--blue-dark);
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background .2s, transform .1s;
+    }
+    .btn-callback:hover { background: var(--yellow-dark); transform: translateY(-1px); }
+
+    .nav {
+      background: var(--blue);
+      display: flex;
+      gap: 0;
+      overflow-x: auto;
+    }
+    .nav a {
+      color: var(--white);
+      text-decoration: none;
+      padding: 12px 18px;
+      font-size: 14px;
+      font-weight: 600;
+      white-space: nowrap;
+      transition: background .2s, color .2s;
+    }
+    .nav a:hover, .nav a.active { background: var(--blue-dark); color: var(--yellow); }
+
+    /* ── HERO ── */
+    .hero {
+      background: linear-gradient(135deg, #050f2e 0%, #0b2472 45%, #1565c0 100%);
+      padding: 70px 24px 80px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 80% 60% at 50% 100%, rgba(21,101,192,.4) 0%, transparent 70%);
+    }
+    .hero-content { position: relative; max-width: 780px; margin: 0 auto; }
+    .hero-badge {
+      display: inline-block;
+      background: var(--yellow);
+      color: var(--blue-dark);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 4px 14px;
+      border-radius: 20px;
+      margin-bottom: 20px;
+      letter-spacing: .5px;
+    }
+    .hero h1 {
+      color: var(--white);
+      font-size: clamp(28px, 5vw, 52px);
+      font-weight: 800;
+      line-height: 1.15;
+      margin-bottom: 16px;
+    }
+    .hero h1 span { color: var(--yellow); }
+    .hero p {
+      color: #a8c4e8;
+      font-size: 18px;
+      margin-bottom: 36px;
+      max-width: 580px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .hero-buttons { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-bottom: 50px; }
+
+    .btn-primary {
+      background: var(--yellow);
+      color: var(--blue-dark);
+      padding: 16px 32px;
+      border-radius: 10px;
+      font-size: 17px;
+      font-weight: 800;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: background .2s, transform .1s, box-shadow .2s;
+      box-shadow: 0 4px 20px rgba(255,214,0,.35);
+    }
+    .btn-primary:hover { background: var(--yellow-dark); transform: translateY(-2px); box-shadow: 0 8px 28px rgba(255,214,0,.5); }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--white);
+      padding: 16px 32px;
+      border-radius: 10px;
+      font-size: 17px;
+      font-weight: 700;
+      text-decoration: none;
+      border: 2px solid rgba(255,255,255,.4);
+      cursor: pointer;
+      transition: border-color .2s, background .2s;
+    }
+    .btn-outline:hover { border-color: var(--yellow); color: var(--yellow); background: rgba(255,214,0,.07); }
+
+    .hero-stats {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+    .stat {
+      text-align: center;
+      color: var(--white);
+    }
+    .stat-num {
+      font-size: 42px;
+      font-weight: 900;
+      color: var(--yellow);
+      line-height: 1;
+    }
+    .stat-label { font-size: 14px; color: #90a8d0; margin-top: 4px; }
+
+    /* ── SECTION COMMON ── */
+    .section { padding: 70px 24px; }
+    .section-gray { background: var(--gray); }
+    .container { max-width: 1140px; margin: 0 auto; }
+    .section-title {
+      font-size: clamp(22px, 3.5vw, 36px);
+      font-weight: 800;
+      text-align: center;
+      margin-bottom: 10px;
+      color: var(--text);
+    }
+    .section-sub {
+      text-align: center;
+      color: var(--text-mid);
+      font-size: 17px;
+      margin-bottom: 48px;
+    }
+
+    /* ── BENEFITS ── */
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 24px;
+    }
+    .benefit-card {
+      background: linear-gradient(135deg, var(--blue-dark), var(--blue));
+      color: var(--white);
+      border-radius: 16px;
+      padding: 36px 24px;
+      text-align: center;
+      transition: transform .2s, box-shadow .2s;
+    }
+    .benefit-card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(11,36,114,.3); }
+    .benefit-icon {
+      font-size: 48px;
+      margin-bottom: 14px;
+      display: block;
+    }
+    .benefit-num {
+      font-size: 48px;
+      font-weight: 900;
+      color: var(--yellow);
+      line-height: 1;
+      margin-bottom: 4px;
+    }
+    .benefit-card h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+    .benefit-card p { font-size: 14px; color: #a8c4e8; }
+
+    /* ── FINDER ── */
+    .finder {
+      background: linear-gradient(135deg, var(--blue-dark), var(--blue));
+      border-radius: 20px;
+      padding: 48px;
+      text-align: center;
+      color: var(--white);
+    }
+    .finder h2 { font-size: 28px; font-weight: 800; margin-bottom: 8px; }
+    .finder p { color: #a8c4e8; margin-bottom: 32px; font-size: 16px; }
+    .finder-form {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      justify-content: center;
+      max-width: 800px;
+      margin: 0 auto 20px;
+    }
+    .finder-form select, .finder-form input {
+      flex: 1;
+      min-width: 160px;
+      padding: 14px 16px;
+      border-radius: 10px;
+      border: 2px solid rgba(255,255,255,.2);
+      background: rgba(255,255,255,.1);
+      color: var(--white);
+      font-size: 15px;
+      outline: none;
+      transition: border-color .2s;
+    }
+    .finder-form select option { background: var(--blue-dark); color: var(--white); }
+    .finder-form select:focus, .finder-form input:focus { border-color: var(--yellow); }
+    .finder-form select::placeholder, .finder-form input::placeholder { color: #90a8d0; }
+    .finder-note { color: #90a8d0; font-size: 13px; }
+    .finder-note a { color: var(--yellow); }
+
+    /* ── PRODUCTS ── */
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 24px;
+    }
+    .product-card {
+      background: var(--white);
+      border-radius: 16px;
+      box-shadow: 0 2px 16px rgba(0,0,0,.08);
+      overflow: hidden;
+      transition: transform .2s, box-shadow .2s;
+      display: flex;
+      flex-direction: column;
+    }
+    .product-card:hover { transform: translateY(-4px); box-shadow: 0 10px 32px rgba(0,0,0,.14); }
+    .product-img {
+      background: var(--gray);
+      padding: 24px;
+      text-align: center;
+      position: relative;
+    }
+    .product-img img { width: 160px; height: 120px; object-fit: contain; }
+    .product-badge {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: #e53935;
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 20px;
+    }
+    .product-body {
+      padding: 20px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    .product-brand {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--blue);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 6px;
+    }
+    .product-name { font-size: 16px; font-weight: 700; margin-bottom: 12px; color: var(--text); }
+    .product-specs { display: flex; gap: 12px; margin-bottom: 16px; flex-wrap: wrap; }
+    .product-spec {
+      background: var(--gray);
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 13px;
+      color: var(--text-mid);
+    }
+    .product-price-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+      margin-top: auto;
+    }
+    .product-price { font-size: 24px; font-weight: 800; color: var(--blue-dark); }
+    .product-old-price { font-size: 15px; color: #aaa; text-decoration: line-through; }
+    .btn-buy {
+      background: var(--yellow);
+      color: var(--blue-dark);
+      border: none;
+      padding: 12px 0;
+      border-radius: 10px;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      width: 100%;
+      transition: background .2s, transform .1s;
+    }
+    .btn-buy:hover { background: var(--yellow-dark); transform: translateY(-1px); }
+
+    /* ── HOW IT WORKS ── */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 0;
+      position: relative;
+    }
+    .step {
+      text-align: center;
+      padding: 32px 24px;
+      position: relative;
+    }
+    .step-num {
+      width: 64px;
+      height: 64px;
+      background: var(--yellow);
+      color: var(--blue-dark);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      font-weight: 900;
+      margin: 0 auto 16px;
+    }
+    .step h3 { font-size: 17px; font-weight: 700; margin-bottom: 8px; }
+    .step p { font-size: 14px; color: var(--text-mid); }
+    .step-arrow {
+      position: absolute;
+      right: -16px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 28px;
+      color: var(--gray-mid);
+      z-index: 1;
+    }
+
+    /* ── REVIEWS ── */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+    .review-card {
+      background: var(--white);
+      border-radius: 16px;
+      padding: 28px;
+      box-shadow: 0 2px 16px rgba(0,0,0,.07);
+      border-left: 4px solid var(--yellow);
+    }
+    .review-stars { color: #ffc107; font-size: 18px; margin-bottom: 12px; }
+    .review-text { font-size: 15px; color: var(--text-mid); margin-bottom: 20px; font-style: italic; line-height: 1.7; }
+    .review-author { display: flex; flex-direction: column; gap: 2px; }
+    .review-name { font-weight: 700; font-size: 15px; }
+    .review-meta { font-size: 13px; color: #aaa; }
+
+    /* ── FAQ ── */
+    .faq-list { max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+    .faq-item {
+      background: var(--white);
+      border-radius: 12px;
+      box-shadow: 0 2px 12px rgba(0,0,0,.07);
+      overflow: hidden;
+    }
+    .faq-q {
+      padding: 20px 24px;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      user-select: none;
+      transition: background .2s;
+    }
+    .faq-q:hover { background: var(--gray); }
+    .faq-q .faq-icon {
+      font-size: 22px;
+      color: var(--blue);
+      flex-shrink: 0;
+      transition: transform .3s;
+    }
+    .faq-a {
+      padding: 0 24px;
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height .35s ease, padding .35s;
+      color: var(--text-mid);
+      font-size: 15px;
+      line-height: 1.7;
+    }
+    .faq-item.open .faq-a { max-height: 200px; padding: 0 24px 20px; }
+    .faq-item.open .faq-icon { transform: rotate(45deg); }
+
+    /* ── CTA BLOCK ── */
+    .cta-block {
+      background: linear-gradient(135deg, var(--blue-dark), var(--blue));
+      border-radius: 20px;
+      padding: 56px 48px;
+      text-align: center;
+      color: var(--white);
+    }
+    .cta-block h2 { font-size: 32px; font-weight: 800; margin-bottom: 12px; }
+    .cta-block p { font-size: 18px; color: #a8c4e8; margin-bottom: 32px; }
+    .cta-phones {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      flex-wrap: wrap;
+      margin-bottom: 28px;
+    }
+    .cta-phone { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+    .cta-phone a { color: var(--yellow); font-size: 26px; font-weight: 900; text-decoration: none; }
+    .cta-phone span { color: #90a8d0; font-size: 13px; }
+
+    /* ── FOOTER ── */
+    .footer {
+      background: #060e22;
+      color: #90a8d0;
+      padding: 48px 24px 24px;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 36px;
+      max-width: 1140px;
+      margin: 0 auto 36px;
+    }
+    .footer-col h4 { color: var(--white); font-size: 16px; font-weight: 700; margin-bottom: 16px; }
+    .footer-col p, .footer-col a {
+      font-size: 14px;
+      line-height: 2;
+      color: #90a8d0;
+      text-decoration: none;
+      display: block;
+    }
+    .footer-col a:hover { color: var(--yellow); }
+    .footer-bottom {
+      border-top: 1px solid #1a2a50;
+      padding-top: 20px;
+      text-align: center;
+      font-size: 13px;
+      max-width: 1140px;
+      margin: 0 auto;
+    }
+
+    /* ── MODAL ── */
+    .modal-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,.65);
+      z-index: 2000;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .modal-overlay.open { display: flex; }
+    .modal {
+      background: var(--white);
+      border-radius: 20px;
+      padding: 40px;
+      max-width: 440px;
+      width: 100%;
+      position: relative;
+      box-shadow: 0 20px 60px rgba(0,0,0,.3);
+    }
+    .modal-close {
+      position: absolute;
+      top: 16px;
+      right: 20px;
+      font-size: 28px;
+      cursor: pointer;
+      color: #aaa;
+      line-height: 1;
+    }
+    .modal-close:hover { color: var(--text); }
+    .modal h2 { font-size: 22px; font-weight: 800; margin-bottom: 8px; }
+    .modal p { color: var(--text-mid); font-size: 14px; margin-bottom: 24px; }
+    .modal-form { display: flex; flex-direction: column; gap: 14px; }
+    .modal-form input {
+      padding: 14px 16px;
+      border: 2px solid var(--gray-mid);
+      border-radius: 10px;
+      font-size: 15px;
+      outline: none;
+      transition: border-color .2s;
+    }
+    .modal-form input:focus { border-color: var(--blue); }
+    .modal-form button {
+      background: var(--yellow);
+      color: var(--blue-dark);
+      border: none;
+      padding: 15px;
+      border-radius: 10px;
+      font-size: 16px;
+      font-weight: 800;
+      cursor: pointer;
+      transition: background .2s;
+    }
+    .modal-form button:hover { background: var(--yellow-dark); }
+    .modal-legal { font-size: 12px; color: #aaa; text-align: center; margin-top: 8px; }
+
+    /* ── WHATSAPP ── */
+    .wa-btn {
+      position: fixed;
+      bottom: 28px;
+      right: 28px;
+      width: 60px;
+      height: 60px;
+      background: #25d366;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 20px rgba(37,211,102,.45);
+      text-decoration: none;
+      z-index: 900;
+      transition: transform .2s, box-shadow .2s;
+    }
+    .wa-btn:hover { transform: scale(1.1); box-shadow: 0 8px 28px rgba(37,211,102,.6); }
+    .wa-btn svg { width: 32px; height: 32px; fill: #fff; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 700px) {
+      .header-top { justify-content: center; }
+      .header-contacts { flex-direction: column; gap: 8px; align-items: center; }
+      .hero { padding: 48px 16px 56px; }
+      .finder { padding: 28px 20px; }
+      .step-arrow { display: none; }
+      .cta-block { padding: 36px 20px; }
+      .cta-block h2 { font-size: 24px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="header-top">
+    <a href="#" class="logo">
+      <span class="logo-icon">AKB</span>
+      <span class="logo-text">⚡<span>HELP</span></span>
+    </a>
+    <div class="header-contacts">
+      <div class="contact-item">
+        <a href="tel:+77051326060">+7 (705) 132-60-60</a>
+        <small>на русском языке</small>
+      </div>
+      <div class="contact-item">
+        <a href="tel:+77051920046">+7 (705) 192-00-46</a>
+        <small>на казахском языке</small>
+      </div>
+    </div>
+    <div class="header-info">
+      <span>📍 г. Алматы, ул. Жарокова 223</span>
+      <strong>⏰ Круглосуточно, без выходных</strong>
+    </div>
+    <button class="btn-callback" onclick="openModal()">Перезвоните мне</button>
+  </div>
+  <nav class="nav">
+    <a href="#finder" class="active">Подобрать модель</a>
+    <a href="#products">Каталог</a>
+    <a href="#how">Как это работает</a>
+    <a href="#reviews">Отзывы</a>
+    <a href="#faq">Вопросы</a>
+    <a href="#contacts">Контакты</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <span class="hero-badge">🔋 Алматы · Астана · Округлосуточно</span>
+    <h1>Аккумуляторы с доставкой<br><span>за 30 минут</span></h1>
+    <p>VARTA, BOSCH, GIGAWATT и 10+ брендов. Подбор по марке авто, установка, гарантия 2 года — всё включено.</p>
+    <div class="hero-buttons">
+      <a href="#finder" class="btn-primary">Подобрать аккумулятор</a>
+      <a href="tel:+77051326060" class="btn-outline">📞 Позвонить сейчас</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <div class="stat-num">30</div>
+        <div class="stat-label">минут доставка</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">24/7</div>
+        <div class="stat-label">без выходных</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">2</div>
+        <div class="stat-label">года гарантия</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">100+</div>
+        <div class="stat-label">моделей в наличии</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFITS -->
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Почему выбирают AKB-Help</h2>
+    <p class="section-sub">Мы работаем так, чтобы вам не нужно было никуда ехать</p>
+    <div class="benefits-grid">
+      <div class="benefit-card">
+        <span class="benefit-icon">🕐</span>
+        <div class="benefit-num">24/7</div>
+        <h3>Круглосуточно</h3>
+        <p>Принимаем заказы и доставляем аккумуляторы в любое время суток, включая праздники</p>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-icon">🚚</span>
+        <div class="benefit-num">30</div>
+        <h3>Минут доставка</h3>
+        <p>Быстрая доставка по всему Алматы. Мастер приедет с инструментом и установит сам</p>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-icon">🛡️</span>
+        <div class="benefit-num">2</div>
+        <h3>Года гарантии</h3>
+        <p>При браке — выезд мастера, бесплатная диагностика и замена без вопросов</p>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-icon">💰</span>
+        <div class="benefit-num">12K</div>
+        <h3>Скидка за старый</h3>
+        <p>Сдайте старый аккумулятор и получите скидку до 12 000 тенге на новый</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINDER -->
+<section class="section section-gray" id="finder">
+  <div class="container">
+    <div class="finder">
+      <h2>Подберём аккумулятор для вашего авто</h2>
+      <p>Выберите марку, модель и год — покажем подходящие варианты</p>
+      <div class="finder-form">
+        <select id="carBrand" onchange="updateModels()">
+          <option value="">— Марка авто —</option>
+        </select>
+        <input type="text" id="carModel" placeholder="Модель (например, Camry)" />
+        <select id="carYear">
+          <option value="">— Год —</option>
+        </select>
+        <button class="btn-primary" onclick="findBattery()">Подобрать</button>
+      </div>
+      <p class="finder-note">Или позвоните нам: <a href="tel:+77051326060">+7 (705) 132-60-60</a> — поможем за 2 минуты</p>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="section" id="products">
+  <div class="container">
+    <h2 class="section-title">Хиты продаж</h2>
+    <p class="section-sub">Самые популярные модели — всегда в наличии</p>
+    <div class="products-grid" id="productsGrid"></div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section section-gray" id="how">
+  <div class="container">
+    <h2 class="section-title">Как это работает</h2>
+    <p class="section-sub">От заявки до установки — без лишних хлопот</p>
+    <div class="steps-grid">
+      <div class="step">
+        <div class="step-num">1</div>
+        <h3>Позвоните или оставьте заявку</h3>
+        <p>Укажите марку авто или позвоните — подберём нужный аккумулятор</p>
+        <span class="step-arrow">›</span>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <h3>Подтвердите заказ</h3>
+        <p>Менеджер перезвонит, уточнит детали и назовёт точное время доставки</p>
+        <span class="step-arrow">›</span>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <h3>Доставка за 30 минут</h3>
+        <p>Мастер приедет с инструментом прямо к вашему автомобилю</p>
+        <span class="step-arrow">›</span>
+      </div>
+      <div class="step">
+        <div class="step-num">4</div>
+        <h3>Установка и гарантия</h3>
+        <p>Замена займёт 5–10 минут. Получите гарантийный талон на 2 года</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="section" id="reviews">
+  <div class="container">
+    <h2 class="section-title">Отзывы клиентов</h2>
+    <p class="section-sub">Более 5000 довольных клиентов по всему Алматы</p>
+    <div class="reviews-grid" id="reviewsGrid"></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section section-gray" id="faq">
+  <div class="container">
+    <h2 class="section-title">Частые вопросы</h2>
+    <p class="section-sub">Если остались вопросы — звоните, ответим сразу</p>
+    <div class="faq-list" id="faqList"></div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section" id="contacts">
+  <div class="container">
+    <div class="cta-block">
+      <h2>Нужен аккумулятор прямо сейчас?</h2>
+      <p>Звоните — привезём и установим за 30 минут, круглосуточно</p>
+      <div class="cta-phones">
+        <div class="cta-phone">
+          <a href="tel:+77051326060">+7 (705) 132-60-60</a>
+          <span>на русском языке</span>
+        </div>
+        <div class="cta-phone">
+          <a href="tel:+77051920046">+7 (705) 192-00-46</a>
+          <span>на казахском языке</span>
+        </div>
+      </div>
+      <button class="btn-primary" onclick="openModal()">Заказать обратный звонок</button>
+      <p style="margin-top:20px;font-size:14px;color:#90a8d0;">📍 ул. Жарокова 223/уг Басенова 1, Алматы &nbsp;|&nbsp; 📧 Zakaz@100amper.kz</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-col">
+      <h4>AKB⚡HELP</h4>
+      <p>Продажа и доставка автомобильных аккумуляторов в Алматы, Астане и Караганде.</p>
+      <p style="margin-top:12px;">8 складов в Алматы · 2 в Астане · 1 в Кар-де</p>
+    </div>
+    <div class="footer-col">
+      <h4>Каталог</h4>
+      <a href="#products">VARTA</a>
+      <a href="#products">BOSCH</a>
+      <a href="#products">GIGAWATT</a>
+      <a href="#products">Все бренды</a>
+    </div>
+    <div class="footer-col">
+      <h4>Компания</h4>
+      <a href="#how">Как мы работаем</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#faq">Вопросы и ответы</a>
+      <a href="#contacts">Контакты</a>
+    </div>
+    <div class="footer-col">
+      <h4>Контакты</h4>
+      <a href="tel:+77051326060">+7 (705) 132-60-60</a>
+      <a href="tel:+77051920046">+7 (705) 192-00-46</a>
+      <a href="mailto:Zakaz@100amper.kz">Zakaz@100amper.kz</a>
+      <p>ул. Жарокова 223/уг Басенова 1</p>
+      <p>Круглосуточно, без выходных</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 AKB-Help — Аккумуляторы в Алматы. Все права защищены.</p>
+  </div>
+</footer>
+
+<!-- WHATSAPP -->
+<a href="https://wa.me/77051326060" class="wa-btn" target="_blank" rel="noopener" title="Написать в WhatsApp">
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+  </svg>
+</a>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeModalOutside(event)">
+  <div class="modal">
+    <span class="modal-close" onclick="closeModal()">×</span>
+    <h2>Перезвоните мне</h2>
+    <p>Оставьте номер — перезвоним в течение 3 минут</p>
+    <div class="modal-form">
+      <input type="text" id="modalName" placeholder="Ваше имя" />
+      <input type="tel" id="modalPhone" placeholder="+7 (___) ___-__-__" />
+      <button onclick="submitCallback()">Жду звонка</button>
+    </div>
+    <p class="modal-legal">Нажимая кнопку, вы соглашаетесь на обработку персональных данных</p>
+  </div>
+</div>
+
+<script src="data/products.js"></script>
+<script>
+  // ── Populate car brands & years
+  const brandSel = document.getElementById('carBrand');
+  const yearSel = document.getElementById('carYear');
+
+  CAR_BRANDS.forEach(b => {
+    const o = document.createElement('option');
+    o.value = b; o.textContent = b;
+    brandSel.appendChild(o);
+  });
+
+  const currentYear = new Date().getFullYear();
+  for (let y = currentYear; y >= 1990; y--) {
+    const o = document.createElement('option');
+    o.value = y; o.textContent = y;
+    yearSel.appendChild(o);
+  }
+
+  // ── Render products
+  function renderProducts() {
+    const grid = document.getElementById('productsGrid');
+    grid.innerHTML = PRODUCTS.map(p => {
+      const discount = Math.round((1 - p.price / p.oldPrice) * 100);
+      return `
+        <div class="product-card">
+          <div class="product-img">
+            <img src="${p.img}" alt="${p.name}" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22160%22 height=%22120%22><rect width=%22160%22 height=%22120%22 fill=%22%23e0e6f0%22/><text x=%2280%22 y=%2265%22 font-size=%2232%22 text-anchor=%22middle%22 fill=%22%231565c0%22>🔋</text></svg>'">
+            <span class="product-badge">−${discount}%</span>
+          </div>
+          <div class="product-body">
+            <div class="product-brand">${p.brand}</div>
+            <div class="product-name">${p.name}</div>
+            <div class="product-specs">
+              <span class="product-spec">⚡ ${p.capacity}</span>
+              <span class="product-spec">📐 ${p.size}</span>
+            </div>
+            <div class="product-price-row">
+              <span class="product-price">${p.price.toLocaleString('ru-RU')} ₸</span>
+              <span class="product-old-price">${p.oldPrice.toLocaleString('ru-RU')} ₸</span>
+            </div>
+            <button class="btn-buy" onclick="buyNow('${p.name}')">Купить сейчас</button>
+          </div>
+        </div>`;
+    }).join('');
+  }
+
+  // ── Render reviews
+  function renderReviews() {
+    const grid = document.getElementById('reviewsGrid');
+    grid.innerHTML = REVIEWS.map(r => `
+      <div class="review-card">
+        <div class="review-stars">${'★'.repeat(r.stars)}</div>
+        <p class="review-text">"${r.text}"</p>
+        <div class="review-author">
+          <span class="review-name">${r.name}</span>
+          <span class="review-meta">${r.car} · ${r.date}</span>
+        </div>
+      </div>`
+    ).join('');
+  }
+
+  // ── Render FAQ
+  function renderFAQ() {
+    const list = document.getElementById('faqList');
+    list.innerHTML = FAQ.map((item, i) => `
+      <div class="faq-item" id="faq-${i}">
+        <div class="faq-q" onclick="toggleFAQ(${i})">
+          ${item.q}
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-a">${item.a}</div>
+      </div>`
+    ).join('');
+  }
+
+  function toggleFAQ(i) {
+    const item = document.getElementById(`faq-${i}`);
+    item.classList.toggle('open');
+  }
+
+  // ── Finder
+  function findBattery() {
+    const brand = document.getElementById('carBrand').value;
+    const model = document.getElementById('carModel').value;
+    if (!brand && !model) {
+      alert('Пожалуйста, выберите марку или введите модель авто');
+      return;
+    }
+    document.getElementById('products').scrollIntoView({ behavior: 'smooth' });
+  }
+
+  // ── Modal
+  function openModal() {
+    document.getElementById('modalOverlay').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal() {
+    document.getElementById('modalOverlay').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  function closeModalOutside(e) {
+    if (e.target === document.getElementById('modalOverlay')) closeModal();
+  }
+  function submitCallback() {
+    const name = document.getElementById('modalName').value.trim();
+    const phone = document.getElementById('modalPhone').value.trim();
+    if (!phone) { alert('Введите номер телефона'); return; }
+    closeModal();
+    alert(`Спасибо, ${name || 'уважаемый клиент'}! Перезвоним вам на ${phone} в течение 3 минут.`);
+  }
+
+  function buyNow(name) {
+    document.getElementById('modalName').value = '';
+    document.getElementById('modalPhone').value = '';
+    openModal();
+  }
+
+  // ── Init
+  renderProducts();
+  renderReviews();
+  renderFAQ();
+
+  // ── Smooth nav highlight
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav a');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(s => {
+      if (window.scrollY >= s.offsetTop - 120) current = s.id;
+    });
+    navLinks.forEach(a => {
+      a.classList.toggle('active', a.getAttribute('href') === `#${current}`);
+    });
+  });
+
+  // Phone input mask
+  document.getElementById('modalPhone').addEventListener('input', function () {
+    let v = this.value.replace(/\D/g, '');
+    if (v.startsWith('8')) v = '7' + v.slice(1);
+    if (v.startsWith('7') && v.length > 1) {
+      v = '+7 (' + v.slice(1, 4) + ') ' + v.slice(4, 7) + '-' + v.slice(7, 9) + '-' + v.slice(9, 11);
+    }
+    this.value = v;
+  });
+</script>
+</body>
+</html>

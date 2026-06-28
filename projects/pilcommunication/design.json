@@ -1,0 +1,367 @@
+{
+  "meta": {
+    "source": "pilcommunication.com",
+    "style": "Editorial Neo-Brutalist",
+    "description": "Bold Italian communication agency aesthetic. Typography IS the design. High contrast, minimal palette, editorial confidence."
+  },
+
+  "designPrinciples": [
+    "Typography is the hero — headlines must dominate the viewport",
+    "Dot separator ( . ) is a brand signature — always paired: WORD . WORD",
+    "Red is used sparingly but boldly — never decorative, always intentional",
+    "All caps everywhere except body copy and fine print",
+    "White space is not empty — it is structural breathing room",
+    "Horizontal rules create rhythm and section division",
+    "Everything aligns to a strict invisible grid — no floating elements",
+    "Black, white, red only — any addition must earn its place",
+    "Editorial confidence: no gradients, no shadows, no decorative flourishes",
+    "The small red square (■) is a brand accent — use once per section maximum"
+  ],
+
+  "colors": {
+    "primary": {
+      "red": "#FF2B1B",
+      "description": "Used for CTA buttons, highlight bands, active states, accent squares. Never diluted."
+    },
+    "neutral": {
+      "black": "#000000",
+      "white": "#FFFFFF",
+      "darkBg": "#111111"
+    },
+    "usage": {
+      "background": "#FFFFFF",
+      "text": "#000000",
+      "accent": "#FF2B1B",
+      "footerBg": "#111111",
+      "footerText": "#FFFFFF",
+      "highlightBand": "#FF2B1B",
+      "highlightBandText": "#FFFFFF",
+      "navActive": "#FF2B1B",
+      "languageSwitcherActive": "#FF2B1B"
+    }
+  },
+
+  "typography": {
+    "displayFont": {
+      "family": "Bebas Neue",
+      "fallback": "Impact, Arial Narrow, sans-serif",
+      "source": "Google Fonts",
+      "characteristics": "Condensed, uppercase-only, zero letter-spacing adjustment needed — ultra-bold impact at any size",
+      "usage": "All hero headlines, service names, section titles, logo"
+    },
+    "bodyFont": {
+      "family": "News Cycle",
+      "fallback": "Georgia, serif",
+      "source": "Google Fonts",
+      "weights": [400, 700],
+      "characteristics": "Newspaper/editorial feel. Clean, readable. Used in nav, body copy, footer links.",
+      "usage": "Navigation items, body paragraphs, footer, labels, CTA text"
+    },
+    "scale": {
+      "hero": {
+        "size": "clamp(72px, 13vw, 180px)",
+        "font": "Bebas Neue",
+        "lineHeight": "0.92",
+        "letterSpacing": "0",
+        "transform": "uppercase",
+        "description": "Fills ~60-70% of viewport width. Dominant. Max impact."
+      },
+      "displayLarge": {
+        "size": "clamp(48px, 8vw, 120px)",
+        "font": "Bebas Neue",
+        "lineHeight": "1.0",
+        "transform": "uppercase",
+        "description": "Service listing rows, section heroes"
+      },
+      "sectionLabel": {
+        "size": "14px",
+        "font": "News Cycle",
+        "weight": 400,
+        "letterSpacing": "0.15em",
+        "transform": "uppercase",
+        "description": "Small section identifier above headlines (e.g. SERVIZI)"
+      },
+      "navItem": {
+        "size": "13px",
+        "font": "News Cycle",
+        "weight": 700,
+        "letterSpacing": "0.05em",
+        "transform": "uppercase",
+        "description": "Navigation links. Tight and precise."
+      },
+      "body": {
+        "size": "16px",
+        "font": "News Cycle",
+        "weight": 400,
+        "lineHeight": "1.6",
+        "description": "Standard paragraph text. Max ~60 chars per line for readability."
+      },
+      "ctaLabel": {
+        "size": "13px",
+        "font": "News Cycle",
+        "weight": 700,
+        "letterSpacing": "0.1em",
+        "transform": "uppercase",
+        "description": "CTA button text beside arrow box"
+      },
+      "footerHeading": {
+        "size": "12px",
+        "font": "News Cycle",
+        "weight": 700,
+        "letterSpacing": "0.12em",
+        "transform": "uppercase",
+        "color": "#FFFFFF",
+        "description": "Footer column headings"
+      },
+      "footerLink": {
+        "size": "13px",
+        "font": "News Cycle",
+        "weight": 400,
+        "color": "#FFFFFF",
+        "description": "Footer navigation links"
+      }
+    }
+  },
+
+  "spacing": {
+    "pageMargin": "clamp(20px, 4vw, 60px)",
+    "sectionGap": "clamp(60px, 10vh, 140px)",
+    "componentGap": "24px",
+    "smallGap": "12px",
+    "xsmallGap": "6px",
+    "note": "Generous vertical rhythm is mandatory. Sections breathe. Never crowd."
+  },
+
+  "layout": {
+    "maxWidth": "none",
+    "containerPadding": "0 clamp(20px, 4vw, 60px)",
+    "grid": "12-column, flexible",
+    "heroLayout": "Full bleed left-aligned text, text fills ~80% of page width",
+    "contentLayout": "Left-aligned with left margin. Right side used for floating CTAs or accent squares.",
+    "centeredSections": "Section labels and certain displays centered horizontally",
+    "footerGrid": "Multi-column: logo+contact | navigation columns | newsletter"
+  },
+
+  "components": {
+    "navbar": {
+      "height": "64px",
+      "background": "#FFFFFF",
+      "borderBottom": "1px solid #000000",
+      "logo": {
+        "font": "Bebas Neue",
+        "size": "28px",
+        "color": "#000000",
+        "text": "pil.",
+        "subtext": { "size": "8px", "color": "#FF2B1B", "font": "News Cycle" }
+      },
+      "links": {
+        "font": "News Cycle",
+        "size": "13px",
+        "weight": 700,
+        "letterSpacing": "0.05em",
+        "color": "#000000",
+        "hoverColor": "#FF2B1B",
+        "activeIndicator": "1px solid #FF2B1B underline"
+      },
+      "languageSwitcher": {
+        "layout": "IT | EN",
+        "activeStyle": "Red filled box (#FF2B1B), white text",
+        "inactiveStyle": "Transparent, black text"
+      },
+      "layout": "Logo left | links centered | language switcher right"
+    },
+
+    "heroSection": {
+      "layout": "Full width, left-aligned",
+      "headline": {
+        "font": "Bebas Neue",
+        "size": "clamp(72px, 13vw, 180px)",
+        "lineHeight": "0.92",
+        "color": "#000000",
+        "pattern": "One word/phrase per line. Fills available width.",
+        "example": "WE DESIGN / COMMUNICATION / ECOSYSTEMS."
+      },
+      "subheadline": {
+        "font": "News Cycle",
+        "size": "14px",
+        "weight": 700,
+        "letterSpacing": "0.15em",
+        "transform": "uppercase",
+        "marginTop": "32px"
+      },
+      "bodyText": {
+        "font": "News Cycle",
+        "size": "16px",
+        "maxWidth": "480px",
+        "marginTop": "16px"
+      }
+    },
+
+    "serviceRow": {
+      "description": "Full-width clickable rows separated by horizontal rules. Each row is a service.",
+      "layout": "Full bleed row, text centered or left-aligned",
+      "height": "auto, padding: 20px 0",
+      "borderTop": "1px solid #000000",
+      "font": "Bebas Neue",
+      "fontSize": "clamp(48px, 8vw, 120px)",
+      "color": "#000000",
+      "pattern": "SERVICE . SERVICE (dot separator)",
+      "highlightState": {
+        "background": "#FF2B1B",
+        "color": "#FFFFFF",
+        "description": "One row highlighted at a time. Full red band across viewport."
+      }
+    },
+
+    "ctaButton": {
+      "description": "Red square arrow box + uppercase text label. No traditional button shape.",
+      "layout": "Inline flex: [red-box][gap][label]",
+      "arrowBox": {
+        "size": "48px × 48px",
+        "background": "#FF2B1B",
+        "color": "#FFFFFF",
+        "content": "→",
+        "fontSize": "20px",
+        "borderRadius": "0"
+      },
+      "label": {
+        "font": "News Cycle",
+        "weight": 700,
+        "size": "13px",
+        "letterSpacing": "0.1em",
+        "transform": "uppercase",
+        "color": "#000000",
+        "marginLeft": "16px",
+        "verticalAlign": "middle"
+      },
+      "hoverState": "Arrow box darkens slightly, label maintains color"
+    },
+
+    "clientLogoTicker": {
+      "description": "Scrolling marquee of client brand logos across full width",
+      "rows": 3,
+      "direction": "horizontal auto-scroll",
+      "background": "#FFFFFF",
+      "logoStyle": "Black only — logos converted to single color",
+      "gap": "60px between logos",
+      "speed": "slow, continuous"
+    },
+
+    "accentSquare": {
+      "description": "Small solid red square used as decorative punctuation. Brand signature.",
+      "size": "10px × 10px",
+      "color": "#FF2B1B",
+      "placement": "Floating near headlines or after content — never inline with text",
+      "usage": "Max 1 per section. Adds tension without noise."
+    },
+
+    "sectionDivider": {
+      "type": "horizontal rule",
+      "color": "#000000",
+      "thickness": "1px",
+      "width": "100%",
+      "margin": "0"
+    },
+
+    "footerBar": {
+      "description": "Pixel/bar-chart decoration at top of footer — cityscape silhouette in black squares",
+      "style": "Rows of varying-height black squares, full width",
+      "background": "white above, black below"
+    },
+
+    "footer": {
+      "background": "#111111",
+      "color": "#FFFFFF",
+      "logo": {
+        "style": "Large outlined/hollow 'pil.' with anniversary badge overlay",
+        "subtext": "20 YEARS OF PEOPLE.",
+        "font": "Bebas Neue"
+      },
+      "grid": "Contact info | Nav columns (4 cols) | Newsletter",
+      "navColumns": {
+        "headingFont": "News Cycle",
+        "headingSize": "12px",
+        "headingWeight": 700,
+        "headingLetterSpacing": "0.12em",
+        "headingTransform": "uppercase",
+        "linkFont": "News Cycle",
+        "linkSize": "13px",
+        "linkWeight": 400,
+        "linkHover": "underline"
+      },
+      "newsletter": {
+        "label": "News Cycle, italic or regular",
+        "input": "Borderless bottom-border only style. White text on dark.",
+        "submitButton": "Arrow icon, no background"
+      },
+      "socialIcons": "Instagram, LinkedIn, Facebook — line/outline style, white",
+      "bottomBar": {
+        "content": "Copyright | Legal | Language switcher",
+        "fontSize": "12px",
+        "color": "#999999"
+      }
+    },
+
+    "emailInput": {
+      "style": "No border except bottom rule (1px white/gray)",
+      "background": "transparent",
+      "color": "#FFFFFF",
+      "font": "News Cycle",
+      "placeholder": "Email*",
+      "submitIcon": "→ arrow, right-aligned"
+    },
+
+    "languageSwitcher": {
+      "options": ["IT", "EN"],
+      "activeStyle": { "background": "#FF2B1B", "color": "#FFFFFF", "padding": "2px 6px" },
+      "inactiveStyle": { "background": "transparent", "color": "inherit" },
+      "separator": "|"
+    }
+  },
+
+  "animation": {
+    "philosophy": "Purposeful only. Motion supports content, never distracts.",
+    "serviceTicker": "Smooth horizontal marquee scroll, no easing",
+    "hoverTransitions": "Instant or 100ms max — editorial snappiness",
+    "pageTransitions": "None or minimal fade — speed signals confidence",
+    "scrollBehavior": "Standard — no parallax, no sticky theatrics"
+  },
+
+  "iconography": {
+    "style": "Minimal, line-based or flat",
+    "arrows": "Simple → used extensively as directional CTA",
+    "socialIcons": "Outline/line style",
+    "noDecorative": "No icon packs. Only functional icons."
+  },
+
+  "imagery": {
+    "philosophy": "Typography leads. Images support.",
+    "clientLogos": "Black monochrome only — brand colors stripped",
+    "photography": "High contrast, editorial, if used",
+    "noStockPhotos": "Never generic stock. Real work only."
+  },
+
+  "voice": {
+    "tone": "Confident. Declarative. No filler words.",
+    "pattern": "Short punchy all-caps statements. Dot separator pairs concepts.",
+    "examples": [
+      "WE DESIGN COMMUNICATION ECOSYSTEMS.",
+      "STRATEGY . BRANDING",
+      "CONTENT . EVENTS",
+      "20 YEARS OF PEOPLE."
+    ]
+  },
+
+  "doNot": [
+    "No gradients",
+    "No drop shadows or box shadows",
+    "No border-radius (sharp corners only)",
+    "No decorative illustrations or icons",
+    "No more than 3 colors (black, white, red)",
+    "No small body text as a hero element",
+    "No centered alignment for hero text (left-align only)",
+    "No multiple font families (only Bebas Neue + News Cycle)",
+    "No soft or pastel color accents",
+    "No rounded buttons"
+  ]
+}
